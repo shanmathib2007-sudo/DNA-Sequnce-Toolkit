@@ -1,0 +1,20 @@
+DNA SEQUENCE ANALYSIS REPORT
+==============================
+Input file: data/sequence.fasta
+Number of FASTA records: 1
+
+Record 1: NC_012920.1_sample Homo sapiens mitochondrion; first 140 nucleotides of RefSeq record
+Total sequence length: 140 bp
+Canonical bases (A/T/G/C): 140 bp
+Ambiguous bases: 0 bp
+A: 28
+T: 39
+G: 36
+C: 37
+GC count: 73
+GC content: 52.14%
+
+Method note:
+GC content = (G + C) / (A + T + G + C) x 100.
+Ambiguous IUPAC symbols are included in total length but excluded
+from the GC percentage denominator.
